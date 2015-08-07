@@ -1,1 +1,3 @@
-Welcome to the HOMM wiki!
+## Pathfinding
+
+При движении по диагонали стоимость равна гипотенузе
